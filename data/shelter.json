@@ -1,0 +1,11 @@
+{
+  "name": "Happy Tails Animal Shelter",
+  "address": "1234 Shelter Rd, San Diego, CA 92101",
+  "phone": "(619) 555-0123",
+  "email": "adoptions@example.org",
+  "hours": {
+    "Monday to Friday": "10:00 AM - 6:00 PM",
+    "Saturday": "10:00 AM - 4:00 PM",
+    "Sunday": "Closed"
+  }
+}
