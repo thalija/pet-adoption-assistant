@@ -50,8 +50,9 @@ python3 -m unittest
 
 ```
 assistant/      Loads and filters the pets
+functions/      Code that runs on AWS Lambda
 data/           Sample pets and shelter details
-tests/          Tests for the search
+tests/          Tests for the search and the Lambda function
 find_pets.py    Searches pets from the terminal
 fetch_pets.py   Downloads the latest pets from the adoption app's API
 ```
